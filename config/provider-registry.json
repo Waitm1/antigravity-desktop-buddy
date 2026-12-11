@@ -1,0 +1,129 @@
+{
+  "non_llm_mcp_keywords": [
+    "filesystem", "github", "gitlab", "postgres", "mysql", "sqlite", "redis",
+    "figma", "canva", "notion", "linear", "slack", "discord", "stripe", "zapier",
+    "supabase", "vercel", "cloudflare", "playwright", "puppeteer", "chrome",
+    "browser", "gdrive", "gdocs", "gsheets", "gmail", "calendar", "context7",
+    "memory", "fetch", "search", "brave", "tavily", "exa", "firecrawl", "docker", "k8s",
+    "desktop-buddy", "buddy"
+  ],
+  "providers": {
+    "antigravity": {
+      "display_name": "星核小猫",
+      "brand": "Antigravity",
+      "avatar_style": "astro_cat",
+      "accent": "#A78BFA",
+      "secondary": "#34D399",
+      "eat_prop": "paper",
+      "context_limit": 512000,
+      "is_host": true
+    },
+    "deepseek": {
+      "keywords": ["deepseek", "ds-", "大肥鱼"],
+      "display_name": "大肥鱼",
+      "brand": "DeepSeek",
+      "avatar_style": "whale_maid",
+      "accent": "#38BDF8",
+      "secondary": "#60A5FA",
+      "eat_prop": "rice",
+      "context_limit": 128000,
+      "balance_endpoint": "/user/balance",
+      "default_models": [
+        { "id": "deepseek-v4-pro", "desc": "深度旗舰 · 复杂推理与评审" },
+        { "id": "deepseek-flash",  "desc": "极速响应 · 轻量高效" }
+      ]
+    },
+    "openai": {
+      "keywords": ["openai", "gpt", "chatgpt", "o1", "o3", "o4"],
+      "display_name": "白龙小O",
+      "brand": "OpenAI",
+      "avatar_style": "openai_bot",
+      "accent": "#C4B5FD",
+      "secondary": "#34D399",
+      "eat_prop": "rice",
+      "context_limit": 128000,
+      "default_models": [
+        { "id": "gpt-4.1",      "desc": "综合旗舰 · 代码与推理" },
+        { "id": "gpt-4.1-mini", "desc": "轻量高速 · 日常协作" },
+        { "id": "o3-mini",      "desc": "深度思考 · 数学与逻辑" }
+      ]
+    },
+    "claude": {
+      "keywords": ["claude", "anthropic"],
+      "display_name": "暖橘克劳",
+      "brand": "Claude",
+      "avatar_style": "claude_fox",
+      "accent": "#F59E0B",
+      "secondary": "#FBBF24",
+      "eat_prop": "rice",
+      "context_limit": 200000,
+      "default_models": [
+        { "id": "claude-sonnet-4", "desc": "主力编程与架构设计" },
+        { "id": "claude-haiku",    "desc": "极速轻量响应" }
+      ]
+    },
+    "kimi": {
+      "keywords": ["kimi", "moonshot"],
+      "display_name": "月光Kimi",
+      "brand": "Kimi",
+      "avatar_style": "kimi_rabbit",
+      "accent": "#60A5FA",
+      "secondary": "#A5B4FC",
+      "eat_prop": "rice",
+      "context_limit": 256000,
+      "default_models": [
+        { "id": "kimi-k2",          "desc": "长文本与深度推理" },
+        { "id": "moonshot-v1-auto", "desc": "自动长上下文适配" }
+      ]
+    },
+    "qwen": {
+      "keywords": ["qwen", "tongyi", "dashscope", "通义"],
+      "display_name": "青扇通义",
+      "brand": "Qwen",
+      "avatar_style": "qwen_dragon",
+      "accent": "#818CF8",
+      "secondary": "#38BDF8",
+      "eat_prop": "rice",
+      "context_limit": 131072,
+      "default_models": [
+        { "id": "qwen-max",   "desc": "通义旗舰 · 复杂任务" },
+        { "id": "qwen-plus",  "desc": "均衡高效" },
+        { "id": "qwen-coder", "desc": "代码专项优化" }
+      ]
+    },
+    "glm": {
+      "keywords": ["glm", "zhipu", "bigmodel", "智谱"],
+      "display_name": "星智小灵",
+      "brand": "GLM",
+      "avatar_style": "generic_buddy",
+      "accent": "#6366F1",
+      "secondary": "#38BDF8",
+      "eat_prop": "rice",
+      "context_limit": 128000,
+      "default_models": [
+        { "id": "glm-4-plus", "desc": "智谱旗舰模型" },
+        { "id": "glm-4-flash", "desc": "高速轻量" }
+      ]
+    },
+    "ollama": {
+      "keywords": ["ollama", "local-llm", "lmstudio", "vllm"],
+      "display_name": "本地小核",
+      "brand": "Ollama",
+      "avatar_style": "generic_buddy",
+      "accent": "#22C55E",
+      "secondary": "#86EFAC",
+      "eat_prop": "rice",
+      "context_limit": 65536,
+      "default_models": [
+        { "id": "local-default", "desc": "本地运行大模型" }
+      ]
+    }
+  },
+  "generic_fallback": {
+    "avatar_style": "generic_buddy",
+    "accent": "#38BDF8",
+    "secondary": "#A78BFA",
+    "eat_prop": "rice",
+    "context_limit": 128000
+  }
+}
