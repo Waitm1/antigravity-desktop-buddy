@@ -1,0 +1,20 @@
+# 运行态缓存、余额、坐标、日志与临时预览文件（勿提交个人数据）
+data/
+*.pid
+*.log
+*.bak
+
+# Python 字节码缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 仅限作者本地测试使用的体验模式配置与演习脚本（不随公开仓库发布）
+config/demo-mode.json
+core/demo-relay.py
+
+# 系统与编辑器临时文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
